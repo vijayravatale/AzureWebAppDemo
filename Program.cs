@@ -22,4 +22,3 @@ app.MapHealthChecks("/healthz");
 app.MapRazorPages();
 
 app.Run();
-
